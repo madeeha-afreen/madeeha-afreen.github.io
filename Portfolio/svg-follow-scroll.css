@@ -1,0 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+/* No @tailwind base — avoids resetting the rest of the portfolio; preflight is off in tailwind.config.js */
+@tailwind components;
+@tailwind utilities;
