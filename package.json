@@ -1,7 +1,7 @@
 {
-	"name": "portfolio-website",
+	"name": "test-website",
 	"private": true,
-	"description": "Static portfolio for GitHub Pages; Vite builds the svg-follow-scroll island into dist-island/.",
+	"description": "Static portfolio; TSX in components/ui is for Next/shadcn migration.",
 	"dependencies": {
 		"framer-motion": "^11.18.2",
 		"gsap": "^3.12.5",
@@ -23,7 +23,6 @@
 		"vite": "^6.0.3"
 	},
 	"scripts": {
-		"build": "vite build --config vite.svg-follow-scroll.config.ts",
 		"build:svg-follow-scroll": "vite build --config vite.svg-follow-scroll.config.ts"
 	}
 }
